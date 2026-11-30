@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /fuel/agent/me
+Disallow: /fuel-agent-me.html
+Disallow: /manual
+Disallow: /flex-fuel-coach-manual.pdf
+Disallow: /thank-you
+Disallow: /r2s-thank-you
+Disallow: /bootcamp-thank-you
+Disallow: /dl/
+Disallow: /road_to_the_stage.pdf
+Disallow: /scripts/
+
+Sitemap: https://www.theflexfacility.com/sitemap.xml
