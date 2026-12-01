@@ -6,6 +6,9 @@
 // mapped to clean URLs in vercel.json. lastmod = last git commit date of the
 // page's source file.
 //
+// /privacy and /terms stay listed (they must be crawlable for SMS/A2P review) but
+// at the lowest priority: they are not search targets.
+//
 // Deliberately NOT listed (and disallowed in robots.txt where private):
 //   /api/*                       serverless functions
 //   /fuel/agent/me               challenge participant's personal page (noindex)
@@ -37,8 +40,8 @@ const ROUTES = [
   { loc: '/reviews', file: 'reviews.html', priority: '0.7' },
   { loc: '/trainers', file: 'trainers.html', priority: '0.6' },
   { loc: '/merch', file: 'merch.html', priority: '0.6' },
-  { loc: '/privacy', file: 'privacy.html', priority: '0.3' },
-  { loc: '/terms', file: 'terms.html', priority: '0.3' },
+  { loc: '/privacy', file: 'privacy.html', priority: '0.1' },
+  { loc: '/terms', file: 'terms.html', priority: '0.1' },
 ];
 
 function lastmod(file) {
