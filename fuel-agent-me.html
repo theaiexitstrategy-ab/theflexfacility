@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/fuel-agent/agent.css">
+<link rel="stylesheet" href="/assets/fuel-agent/feed.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6T75SN79LV"></script>
 <script>
@@ -30,9 +31,17 @@
   <a href="/fuel/agent" class="link">Leaderboard</a>
 </header>
 
-<main class="wrap" id="app">
+<div class="ff-tabs" role="tablist" aria-label="My Challenge or Flex Feed">
+  <button type="button" role="tab" id="tabChallenge" data-tab="challenge" aria-controls="app" aria-selected="true">My Challenge</button>
+  <button type="button" role="tab" id="tabFeed" data-tab="feed" aria-controls="feed" aria-selected="false" tabindex="-1">Flex Feed</button>
+</div>
+
+<main class="wrap" id="app" role="tabpanel" aria-labelledby="tabChallenge">
   <section><div class="placeholder"><b>Loading…</b></div></section>
 </main>
+
+<!-- Flex Feed: members-only, Flex Fuel sign-in (assets/fuel-agent/feed.js) -->
+<main class="wrap" id="feed" role="tabpanel" aria-labelledby="tabFeed" hidden></main>
 
 <footer class="site">
   <nav aria-label="Footer">
@@ -44,6 +53,7 @@
 </footer>
 
 <script src="/assets/fuel-agent/agent.js"></script>
+<script src="/assets/fuel-agent/feed.js" defer></script>
 <script>
 (function () {
   'use strict';
