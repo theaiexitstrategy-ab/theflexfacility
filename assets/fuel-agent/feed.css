@@ -1,0 +1,30 @@
+/* © 2026 GoElev8.ai | Aaron Bryant. All rights reserved. Unauthorized use prohibited. */
+/* Flex Feed tab on /fuel/agent/me (assets/fuel-agent/feed.js). Uses agent.css tokens. */
+
+.ff-tabs { display: flex; gap: 6px; max-width: 620px; margin: 0 auto 6px; padding: 0 16px; }
+.ff-tabs [role="tab"] { flex: 1; min-height: 46px; border-radius: 12px; border: 1.5px solid var(--gold-line); background: transparent; color: var(--muted);
+  font: 700 15px/1 var(--body); letter-spacing: .04em; cursor: pointer; }
+.ff-tabs [role="tab"][aria-selected="true"] { background: var(--gold); border-color: var(--gold); color: #0d0d0d; }
+
+.ff-form { display: grid; gap: 10px; text-align: left; max-width: 420px; margin: 16px auto 0; }
+.ff-label { font-size: 14px; color: var(--muted); }
+.ff-input { min-height: 52px; border-radius: 14px; border: 1.5px solid var(--gold-line); background: var(--card-2, #1a1a1a); color: var(--text);
+  font-size: 17px; padding: 0 14px; width: 100%; box-sizing: border-box; }
+.ff-err { color: #ff8a80; font-size: 14px; margin: 4px 0 0; }
+
+.ff-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.ff-top .btn { min-height: 44px; padding: 10px 16px; }
+.ff-item { margin-top: 12px; padding: 14px; }
+.ff-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.ff-av { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; flex: none; display: grid; place-items: center; background: #000;
+  box-shadow: 0 0 0 1.5px var(--gold-line); font: 700 13px/1 var(--body); color: var(--gold); }
+.ff-who { line-height: 1.3; min-width: 0; }
+.ff-media { display: block; width: 100%; max-height: 70vh; object-fit: contain; border-radius: 12px; background: #000; }
+.ff-cap { margin: 10px 0 6px; white-space: pre-wrap; word-break: break-word; }
+.ff-card-text { margin: 0 0 6px; }
+.ff-cheers { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.ff-cheer { min-height: 40px; min-width: 52px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card-2, #1a1a1a);
+  color: var(--text); font-size: 16px; cursor: pointer; }
+span.ff-cheer { display: inline-flex; align-items: center; cursor: default; }
+.ff-cheer[aria-pressed="true"] { border-color: var(--gold); background: var(--gold-soft); }
+.ff-minor { font-size: 14px; }
