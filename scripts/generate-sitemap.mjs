@@ -12,6 +12,7 @@
 // Deliberately NOT listed (and disallowed in robots.txt where private):
 //   /api/*                       serverless functions
 //   /fuel/agent/me               challenge participant's personal page (noindex)
+//   /fuel/agent/step-challenge   ended Nov 2026 step challenge + its /rules (noindex, unlinked)
 //   /manual                      internal coach manual (noindex)
 //   /thank-you, /r2s-thank-you, /bootcamp-thank-you   post-signup/purchase pages
 //   /dl/*, *.pdf                 paid program / internal PDFs
