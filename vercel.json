@@ -16,6 +16,8 @@
     { "source": "/fuel/agent", "destination": "/fuel-agent.html" },
     { "source": "/fuel/agent/me", "destination": "/fuel-agent-me.html" },
     { "source": "/fuel/agent/rules", "destination": "/fuel-agent-rules.html" },
+    { "source": "/fuel/agent/step-challenge", "destination": "/fuel-agent-step-challenge.html" },
+    { "source": "/fuel/agent/step-challenge/rules", "destination": "/fuel-agent-step-challenge-rules.html" },
     { "source": "/reviews", "destination": "/reviews.html" },
     { "source": "/about", "destination": "/about.html" },
     { "source": "/manual", "destination": "/manual.html" }

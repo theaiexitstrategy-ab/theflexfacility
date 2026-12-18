@@ -162,7 +162,7 @@
         </div>
         <div class="field"><label for="j-email">Email</label><input id="j-email" type="email" autocomplete="email" inputmode="email" required></div>
         <div class="field"><label for="j-phone">Phone <span class="muted">(optional)</span></label><input id="j-phone" type="tel" autocomplete="tel" inputmode="tel"></div>
-        <label class="check"><input id="j-consent" type="checkbox"> <span>I agree to the <a href="/fuel/agent/rules" target="_blank" rel="noopener">challenge rules</a>. The leaderboard shows only my first name and last initial.</span></label>
+        <label class="check"><input id="j-consent" type="checkbox"> <span>I agree to the <a href="/fuel/agent/step-challenge/rules" target="_blank" rel="noopener">challenge rules</a>. The leaderboard shows only my first name and last initial.</span></label>
         <p class="error" role="alert"></p>
         <button class="btn primary wide" type="submit">Join the challenge 💪🏾</button>
       </form>`);
