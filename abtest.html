@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/flex-logo.png">
+<title>90-Day Challenge start options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0d0d;--card:#151821;--card2:#1d212c;--ink:#f2f2f2;--mute:#a9adb6;--gold:#c8a84b;--line:rgba(255,255,255,.1);--a:#c8a84b;--b:#7cc4e8}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1100px;margin:0 auto}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px);text-transform:uppercase}
+h2{font-size:30px;text-transform:uppercase;margin-bottom:14px}
+h3{font-size:22px}
+p{margin:0 0 10px}
+.lede{font-size:19px;color:var(--mute);max-width:720px;margin-top:14px}
+.set{display:inline-block;margin-top:18px;padding:10px 14px;border-radius:12px;background:var(--card2);border:1px solid rgba(200,168,75,.4)}
+.set b{color:var(--gold)}
+.hero{background:linear-gradient(180deg,#1a1710,#0d0d0d);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:22px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;border-top:4px solid var(--c)}
+.opt h3{color:var(--c)}
+.opt p{color:var(--mute);margin:8px 0 0}
+/* timelines */
+.tl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.tl + .tl{margin-top:14px}
+.row{display:grid;grid-template-columns:minmax(90px,150px) 1fr;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.lbl{font-size:14px;color:var(--mute)}
+.lbl b{display:block;color:var(--ink);font-size:15px}
+.track{position:relative;height:30px;background:var(--card2);border-radius:8px}
+.bar{position:absolute;top:9px;height:12px;border-radius:6px;background:var(--c);opacity:.35}
+.dot{position:absolute;top:3px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--c);color:#0d0d0d;font:800 11px/24px Barlow,sans-serif;text-align:center}
+.win{position:absolute;top:0;bottom:0;background:rgba(200,168,75,.22);border-left:1px dashed var(--gold);border-right:1px dashed var(--gold)}
+.axis{position:relative;height:18px;margin-left:calc(min(150px,max(90px,22%)) + 12px);font-size:12px;color:var(--mute)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+/* compare */
+.cmp{display:grid;gap:10px}
+.cr{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.cr > div{padding:14px 16px}
+.cr .q{font-weight:700;background:var(--card2)}
+.cr .ca{border-left:3px solid var(--a)}
+.cr .cb{border-left:3px solid var(--b)}
+.cr .t{display:none;font:800 13px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:4px}
+.ca .t{color:var(--a)}.cb .t{color:var(--b)}
+@media(max-width:700px){.cr{grid-template-columns:1fr}.cr .t{display:block}.cr .ca,.cr .cb{border-left:0;border-top:1px solid var(--line)}}
+/* wording */
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.w{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:14px;padding:18px}
+.w h3{color:var(--c);margin-bottom:10px}
+.w li{margin-bottom:8px;color:var(--ink)}
+.w ol{padding-left:20px;margin:0}
+.same{color:var(--mute)}
+.end{border-top:1px solid var(--line)}
+.end p{font-size:18px}
+.end b{color:var(--gold)}
+</style>
+
+</head>
+<body>
+<section class="band hero">
+  <div class="in">
+    <h1>How should the 90 days start?</h1>
+    <p class="lede">Kenny, the 90-Day Flex Challenge rules are ready except for one call that's yours: does everyone run the 90 days together, or does each person start when they weigh in? Everything else in the rules is the same either way.</p>
+    <p class="set">Set either way: <b>kickoff weigh-in week, Sunday Dec 27 to Sunday Jan 3</b>.</p>
+    <div class="pick">
+      <div class="opt" style="--c:var(--a)"><h3>Option A · One shared start</h3><p>Everyone who weighs in during kickoff week runs Jan 4 to Apr 3, 2027 together. Same weigh-in weeks, one leaderboard, one finish line.</p></div>
+      <div class="opt" style="--c:var(--b)"><h3>Option B · Rolling start</h3><p>Your 90 days start the day of your first weigh-in. Join in January or June, you're in the challenge right away on your own clock.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>What it looks like</h2>
+    <div class="tl" style="--c:var(--a)">
+      <h3 style="color:var(--a);margin-bottom:8px">Option A · One shared start</h3>
+      <div id="ta"></div>
+      <p class="note">Shaded = weigh-in weeks: Jan 30 to Feb 5 (day 30), Mar 1 to 7 (day 60), Mar 31 to Apr 6 (day 90). Someone who signs up Jan 20 gets coaching right away and joins the next round.</p>
+    </div>
+    <div class="tl" style="--c:var(--b)">
+      <h3 style="color:var(--b);margin-bottom:8px">Option B · Rolling start</h3>
+      <div id="tb"></div>
+      <p class="note">Example members, made up to show the pattern. Each person weighs in on their own day 30, 60 and 90, give or take 3 days.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <h2>Side by side</h2>
+    <div class="cmp" id="cmp"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <h2>Rules wording for each</h2>
+    <p class="same" style="margin-bottom:14px">This replaces the "When it starts" section of the rules page at theflexfacility.com/fuel/agent/rules. Nothing else on the page changes.</p>
+    <div class="words">
+      <div class="w" style="--c:var(--a)"><h3>Option A</h3><ol>
+        <li>Kickoff weigh-in week is Sunday, December 27, 2026 to Sunday, January 3, 2027.</li>
+        <li>The challenge runs Monday, January 4 to Saturday, April 3, 2027 for everyone who weighs in during kickoff week.</li>
+        <li>Weigh-in weeks: January 30 to February 5 (day 30), March 1 to 7 (day 60), and March 31 to April 6 (day 90).</li>
+        <li>Join after January 3? You get full coaching right away and can enter the next round of the challenge.</li>
+      </ol></div>
+      <div class="w" style="--c:var(--b)"><h3>Option B</h3><ol>
+        <li>Your 90 days start on the day of your first in-person weigh-in.</li>
+        <li>Launch weigh-in week is Sunday, December 27, 2026 to Sunday, January 3, 2027. After that, you can weigh in to start any time.</li>
+        <li>Your day 30, 60 and 90 weigh-ins are counted from your start date, give or take 3 days.</li>
+        <li>Monthly winners are the top-ranked entrants among everyone whose day 30 or day 60 weigh-in falls in that calendar month.</li>
+      </ol></div>
+    </div>
+  </div>
+</section>
+
+<section class="band end">
+  <div class="in">
+    <p><b>What we need from you:</b> reply with A or B. If it's A, also tell us when the next round starts for people who join after January 3.</p>
+    <p class="same">Same in both: 18+, in-person weigh-ins verified by a trainer, ranking by % of body weight lost capped at 1% a week, monthly winners at day 30 and 60, top 3 grand prizes at day 90, Most Consistent award, Flex Dollars for logging 70+ of 90 days.</p>
+  </div>
+</section>
+
+<script>
+{
+  const T0 = Date.UTC(2026, 11, 27), T1 = Date.UTC(2027, 4, 15);
+  const pos = (s) => ((Date.parse(s + 'T00:00:00Z') - T0) / (T1 - T0) * 100).toFixed(2) + '%';
+  const add = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const ticks = [['2026-12-27', 'Dec 27'], ['2027-02-01', 'Feb 1'], ['2027-03-01', 'Mar 1'], ['2027-04-01', 'Apr 1'], ['2027-05-01', 'May 1']];
+  const axis = '<div class="axis">' + ticks.map(([d, l]) => `<span style="left:${pos(d)}">${l}</span>`).join('') + '</div>';
+  const span = (a, b) => `left:${pos(a)};width:calc(${pos(b)} - ${pos(a)})`;
+  const dots = (pts) => pts.map(([d, l]) => `<span class="dot" style="left:${pos(d)}">${l}</span>`).join('');
+  const row = (lbl, sub, inner) => `<div class="row"><div class="lbl"><b>${lbl}</b>${sub}</div><div class="track">${inner}</div></div>`;
+
+  // Option A: everyone shares Day 1 = Jan 4; day N = Jan 4 + N - 1.
+  const wins = [['2026-12-27', '2027-01-04'], ['2027-01-30', '2027-02-06'], ['2027-03-01', '2027-03-08'], ['2027-03-31', '2027-04-07']];
+  const winHtml = wins.map(([a, b]) => `<span class="win" style="${span(a, b)}"></span>`).join('');
+  const aPts = [['2027-01-04', 'S'], ['2027-02-02', '30'], ['2027-03-04', '60'], ['2027-04-03', '90']];
+  document.getElementById('ta').innerHTML =
+    row('Everyone', 'Jan 4 to Apr 3', winHtml + `<span class="bar" style="${span('2027-01-04', '2027-04-03')}"></span>` + dots(aPts)) + axis;
+
+  // Option B: each example member's own clock from their weigh-in day.
+  const people = [['Member 1', '2026-12-29'], ['Member 2', '2027-01-20'], ['Member 3', '2027-02-10']];
+  const fmt = (s) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  document.getElementById('tb').innerHTML = people.map(([n, s]) => {
+    const e = add(s, 90);
+    return row(n, 'Starts ' + fmt(s), `<span class="bar" style="${span(s, e)}"></span>` + dots([[s, 'S'], [add(s, 30), '30'], [add(s, 60), '60'], [e, '90']]));
+  }).join('') + axis;
+
+  const rows = [
+    ['Someone who signs up Jan 20', 'Starts coaching that day. Joins the challenge in the next round.', 'Weighs in that week and is in the challenge right away. Finishes around Apr 20.'],
+    ['Selling it', 'A real deadline: "weigh in by Jan 3." After that, the challenge is a "next round" promise.', 'Every sign-up, any month, gets the challenge right away. No deadline to push.'],
+    ['Your trainers', 'Four busy weigh-in weeks, quiet in between.', 'A few weigh-ins every week, all year. Each person has their own dates to keep track of.'],
+    ['Monthly winners', 'One clear winner at day 30 (early Feb) and day 60 (early Mar), from the whole group.', 'Picked each month from whoever hit day 30 or 60 that month. Some months that may be a small group.'],
+    ['Men and women ranked separately (40+)', 'One big group, so 40 is easier to reach.', 'Counted per prize date, so 40 is harder to reach.'],
+    ['Leaderboard and hype', 'Everyone racing together toward one finish date (Apr 3).', 'Always open, but no single finale to rally around.'],
+  ];
+  document.getElementById('cmp').innerHTML = rows.map(([q, a, b]) =>
+    `<div class="cr"><div class="q">${q}</div><div class="ca"><span class="t">Option A</span>${a}</div><div class="cb"><span class="t">Option B</span>${b}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
