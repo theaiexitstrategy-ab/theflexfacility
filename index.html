@@ -306,6 +306,8 @@
   .back:hover { color: var(--text); border-color: rgba(255,255,255,.3); }
   .back svg { width: 18px; height: 18px; transform: rotate(180deg); }
   .fine { font-size: 0.74rem; color: var(--mute-2); line-height: 1.55; margin-top: 14px; }
+  .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.74rem; color: var(--mute-2); line-height: 1.55; margin: 4px 0 14px; cursor: pointer; }
+  .consent input { margin-top: 3px; width: 16px; height: 16px; flex: none; accent-color: var(--red-hot); }
   .fine a { color: var(--mute); text-decoration: underline; text-underline-offset: 2px; }
   .fine a:hover { color: var(--red-hot); }
   .assure { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; font-size: 0.8rem; color: var(--mute); }
@@ -755,11 +757,7 @@ div[class*="vapi"] button {
       </div>
 
       <div class="fstep on" data-step="1">
-        <div class="field-row">
-          <div class="field"><label class="lbl" for="afName">Athlete's name</label><input class="inp" id="afName" type="text" autocomplete="name" placeholder="First and last name"></div>
-          <div class="field"><label class="lbl" for="afAge">Age</label><input class="inp" id="afAge" type="text" inputmode="numeric" placeholder="14"></div>
-        </div>
-        <p class="err" id="afNameErr">Add your athlete's name to continue.</p>
+        <div class="field"><label class="lbl" for="afName">Athlete's first name <i>(optional)</i></label><input class="inp" id="afName" type="text" autocomplete="off" placeholder="First name"></div>
         <fieldset class="field" style="border:0">
           <legend class="lbl">Sport</legend>
           <div class="chips">
@@ -789,15 +787,16 @@ div[class*="vapi"] button {
       </div>
 
       <div class="fstep" data-step="2">
-        <div class="field"><label class="lbl" for="afParent">Parent / guardian name <i>(optional)</i></label><input class="inp" id="afParent" type="text" autocomplete="name" placeholder="Your name"></div>
-        <div class="field"><label class="lbl" for="afPhone">Mobile number</label><input class="inp" id="afPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567"></div>
-        <p class="err" id="afPhoneErr">Enter a 10-digit phone number so we can text you a time.</p>
+        <div class="field"><label class="lbl" for="afParent">Parent / guardian name</label><input class="inp" id="afParent" type="text" autocomplete="name" placeholder="Your first and last name"></div>
+        <p class="err" id="afParentErr">Add your name so we know who to contact.</p>
+        <div class="field"><label class="lbl" for="afPhone">Parent / guardian mobile</label><input class="inp" id="afPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567"></div>
+        <p class="err" id="afPhoneErr">Enter a 10-digit phone number so we can reach you.</p>
+        <label class="consent" for="afConsent"><input type="checkbox" id="afConsent"><span>Text me about my athlete's assessment and programs from The Flex Facility. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See <a href="/privacy">Privacy</a> &amp; <a href="/terms">Terms</a>.</span></label>
         <div class="fc-actions">
           <button class="back" type="button" onclick="assessBack()" aria-label="Back"><svg><use href="#i-arrow"/></svg></button>
           <button class="btn btn-primary btn-block uf-submit" type="button" onclick="handleAssessment(this)">Claim my free assessment <span class="arr"><svg><use href="#i-arrow"/></svg></span></button>
         </div>
         <p class="assure"><svg><use href="#i-shield"/></svg>No commitment. No sales pitch. Just results-focused coaching.</p>
-        <p class="fine">By submitting, you agree to receive SMS from The Flex Facility about your assessment and our programs. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See <a href="/privacy">Privacy</a> &amp; <a href="/terms">Terms</a>.</p>
       </div>
     </div>
   </div>
@@ -1041,9 +1040,9 @@ div[class*="vapi"] button {
         <div><b>This is also NIL training</b><p>The physique, the measurables, the presence — that's what scouts and sponsors pay for. Start building it now.</p></div>
       </div>
       <div class="final-grid">
-        <div class="field"><label class="lbl" for="cfName">Athlete's name</label><input class="inp" id="cfName" type="text" autocomplete="name" placeholder="First and last name"></div>
-        <div class="field"><label class="lbl" for="cfPhone">Mobile number</label><input class="inp" id="cfPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567"></div>
-        <div class="field"><label class="lbl" for="cfIg">Instagram <i>(optional)</i></label><input class="inp" id="cfIg" type="text" placeholder="@yourhandle"></div>
+        <div class="field"><label class="lbl" for="cfParent">Parent / guardian name</label><input class="inp" id="cfParent" type="text" autocomplete="name" placeholder="Your first and last name"></div>
+        <div class="field"><label class="lbl" for="cfPhone">Parent / guardian mobile</label><input class="inp" id="cfPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567"></div>
+        <div class="field"><label class="lbl" for="cfName">Athlete's first name <i>(optional)</i></label><input class="inp" id="cfName" type="text" autocomplete="off" placeholder="First name"></div>
         <div class="field">
           <label class="lbl" for="cfSport">Sport</label>
           <select class="inp" id="cfSport">
@@ -1051,10 +1050,10 @@ div[class*="vapi"] button {
             <option>Football</option><option>Basketball</option><option>Baseball / Softball</option><option>Track & Field</option><option>Soccer</option><option>Wrestling</option><option>Other</option>
           </select>
         </div>
-        <p class="err full" id="cfErr">Add the athlete's name and a 10-digit phone number.</p>
+        <div class="full"><label class="consent" for="cfConsent"><input type="checkbox" id="cfConsent"><span>Text me about my athlete's assessment and programs from The Flex Facility. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See <a href="/privacy">Privacy</a> &amp; <a href="/terms">Terms</a>.</span></label></div>
+        <p class="err full" id="cfErr">Add your name and a 10-digit phone number.</p>
         <div class="full"><button class="btn btn-primary btn-block cta-btn" type="button" onclick="handleCTA(this)">Book free assessment now <span class="arr"><svg><use href="#i-arrow"/></svg></span></button></div>
       </div>
-      <p class="fine">By submitting, you agree to receive SMS from The Flex Facility about your assessment and our programs. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See <a href="/privacy">Privacy</a> &amp; <a href="/terms">Terms</a>.</p>
     </div>
     <div class="final-meta"><span>No commitment</span><span>20-minute session</span><span>Earth City, MO or virtual</span></div>
     <a class="fit-link" href="/fit">Not training for a sport? <span>Check out our Fitness &amp; Bodybuilding programs →</span></a>
@@ -1190,6 +1189,48 @@ function sendGoElev8Lead(extra) {
   }
 }
 
+// ── ATTRIBUTION — first landing page, referrer and utm_* for this tab's visit ──
+var FLEX_ATTR = (function () {
+  var KEY = 'flex_attr', a;
+  try { a = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
+  if (a) return a;
+  var q = new URLSearchParams(location.search);
+  a = { landing_page: location.origin + location.pathname + location.search, referrer: document.referrer || '' };
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) { a[k] = q.get(k) || ''; });
+  try { sessionStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {}
+  return a;
+})();
+
+// ── CAPTURE-LEAD (GoElev8 Supabase edge function) ──
+const CAPTURE_LEAD_URL = 'https://bnkoqybkmwtrlorhowyv.supabase.co/functions/v1/capture-lead';
+const CONSENT_TEXT = "Text me about my athlete's assessment and programs from The Flex Facility. Msg frequency varies. Msg & data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.";
+function sendCaptureLead(f) {
+  var body = Object.assign({
+    client_id: 'flex-facility',
+    full_name: f.parent_name,
+    phone: f.phone,
+    lead_source: f.source,
+    athlete_name: f.athlete_name || '',
+    sms_consent: !!f.sms_consent,
+    sms_consent_text: f.sms_consent ? CONSENT_TEXT : '',
+    sms_consent_at: f.sms_consent ? new Date().toISOString() : ''
+  }, FLEX_ATTR);
+  // capture-lead currently stores only name/phone/email/source/notes, so the
+  // same facts also ride in notes until the function stores them as fields.
+  body.notes = [
+    'Athlete: ' + (f.athlete_name || '-'),
+    'Sport: ' + (f.sport || '-'), 'Goal: ' + (f.goal || '-'),
+    'SMS consent: ' + (f.sms_consent ? 'yes ' + body.sms_consent_at : 'no'),
+    'Landing: ' + FLEX_ATTR.landing_page, 'Referrer: ' + (FLEX_ATTR.referrer || '-'),
+    'UTM: ' + ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
+      .map(function (k) { return FLEX_ATTR[k]; }).join(' / ')
+  ].join('\n');
+  try {
+    fetch(CAPTURE_LEAD_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: true })
+      .catch(function (e) { console.error('[capture-lead] FAILED', e); });
+  } catch (e) { /* never block the redirect */ }
+}
+
 // ── HELPERS ──
 function $(id) { return document.getElementById(id); }
 function val(id) { var el = $(id); return el ? el.value.trim() : ''; }
@@ -1204,31 +1245,31 @@ function setStep(n) {
   $('afStepLabel').textContent = 'Step ' + n + ' of 2';
 }
 function assessNext() {
-  var ok = !!val('afName');
-  markBad('afName', !ok); showErr('afNameErr', !ok);
-  if (!ok) { $('afName').focus(); return; }
   setStep(2);
-  setTimeout(function () { $('afPhone').focus({ preventScroll: true }); }, 50);
+  setTimeout(function () { $('afParent').focus({ preventScroll: true }); }, 50);
 }
 function assessBack() { setStep(1); }
-$('afName').addEventListener('input', function () { markBad('afName', false); showErr('afNameErr', false); });
+$('afParent').addEventListener('input', function () { markBad('afParent', false); showErr('afParentErr', false); });
 $('afPhone').addEventListener('input', function () { markBad('afPhone', false); showErr('afPhoneErr', false); });
 
 // ── FORM SUBMIT (top form) — payload keys unchanged ──
 function submitFormTop(btn) {
   var sport = document.querySelector('input[name="afSport"]:checked');
-  const payload = {
-    name: val('afName'),
-    athlete_age: val('afAge'),
+  const payload = Object.assign({
+    name: val('afParent'),
     parent_name: val('afParent'),
+    athlete_name: val('afName'),
     phone: val('afPhone'),
     email: '',
     program_interest: sport ? sport.value : '',
     primary_goal: val('afGoal'),
+    sms_consent: $('afConsent').checked,
     source: 'primary_page_top',
     timestamp: new Date().toISOString(),
     page_url: window.location.href
-  };
+  }, FLEX_ATTR);
+  sendCaptureLead({ parent_name: payload.parent_name, athlete_name: payload.athlete_name, phone: payload.phone,
+    sport: payload.program_interest, goal: payload.primary_goal, sms_consent: payload.sms_consent, source: payload.source });
 
   btn.disabled = true; btn.style.opacity = '0.7';
   btn.firstChild.textContent = 'Redirecting… ';
@@ -1245,16 +1286,20 @@ function submitFormTop(btn) {
 
 // ── FORM SUBMIT (bottom form) — payload keys unchanged ──
 function submitFormBottom(btn) {
-  const payload = {
-    name: val('cfName'),
+  const payload = Object.assign({
+    name: val('cfParent'),
+    parent_name: val('cfParent'),
+    athlete_name: val('cfName'),
     phone: val('cfPhone'),
-    instagram: val('cfIg'),
     email: '',
     program_interest: val('cfSport'),
+    sms_consent: $('cfConsent').checked,
     source: 'primary_page_bottom',
     timestamp: new Date().toISOString(),
     page_url: window.location.href
-  };
+  }, FLEX_ATTR);
+  sendCaptureLead({ parent_name: payload.parent_name, athlete_name: payload.athlete_name, phone: payload.phone,
+    sport: payload.program_interest, sms_consent: payload.sms_consent, source: payload.source });
 
   btn.disabled = true; btn.style.opacity = '0.7';
   btn.firstChild.textContent = 'Redirecting… ';
@@ -1270,16 +1315,18 @@ function submitFormBottom(btn) {
 }
 
 function handleAssessment(btn) {
-  var ok = validPhone(val('afPhone'));
-  markBad('afPhone', !ok); showErr('afPhoneErr', !ok);
-  if (!ok) { $('afPhone').focus(); return; }
+  var okName = !!val('afParent'), okPhone = validPhone(val('afPhone'));
+  markBad('afParent', !okName); showErr('afParentErr', !okName);
+  markBad('afPhone', !okPhone); showErr('afPhoneErr', !okPhone);
+  if (!okName) { $('afParent').focus(); return; }
+  if (!okPhone) { $('afPhone').focus(); return; }
   submitFormTop(btn);
 }
 function handleCTA(btn) {
-  var okName = !!val('cfName'), okPhone = validPhone(val('cfPhone'));
-  markBad('cfName', !okName); markBad('cfPhone', !okPhone);
+  var okName = !!val('cfParent'), okPhone = validPhone(val('cfPhone'));
+  markBad('cfParent', !okName); markBad('cfPhone', !okPhone);
   showErr('cfErr', !(okName && okPhone));
-  if (!okName) { $('cfName').focus(); return; }
+  if (!okName) { $('cfParent').focus(); return; }
   if (!okPhone) { $('cfPhone').focus(); return; }
   submitFormBottom(btn);
 }
