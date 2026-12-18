@@ -13,6 +13,7 @@
 //   /api/*                       serverless functions
 //   /fuel/agent/me               challenge participant's personal page (noindex)
 //   /manual                      internal coach manual (noindex)
+//   /abtest                      internal decision page for Coach Kenny (noindex)
 //   /thank-you, /r2s-thank-you, /bootcamp-thank-you   post-signup/purchase pages
 //   /dl/*, *.pdf                 paid program / internal PDFs
 //   /*.html                      raw files behind the clean URLs (duplicates)
