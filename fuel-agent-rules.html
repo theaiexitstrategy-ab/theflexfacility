@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="/assets/fuel-agent/agent.css">
 <link rel="stylesheet" href="/assets/fuel-agent/lp.css">
 <style>
-  /* Owner TODOs: visible on purpose so they get filled in before this ships. */
+  /* Open decision (start model): visible on purpose so it gets filled in before this ships. */
   .todo { display: block; margin-top: 6px; padding: 8px 10px; border-radius: 8px; border: 1px dashed var(--warn); color: var(--warn); font-size: 14px; }
   .rules-sec h2 { font-size: 24px; margin: 0 0 12px; }
   .rules-sec + .rules-sec { margin-top: 12px; }
@@ -46,60 +46,72 @@
   <section style="padding-top:10px">
     <p class="eyebrow">Official rules</p>
     <h1 style="font-size:40px;margin-top:6px">The 90-Day Flex Challenge</h1>
-    <p class="muted">Included with every Flex Fuel plan.
-      <span class="todo">TODO (owner): challenge start date(s), or whether each person's 90 days start at their own first weigh-in. Time zone.</span></p>
+    <p class="muted">Included with every Flex Fuel plan. All dates and times are Central Time.</p>
     <div class="card gold" style="margin-top:16px"><p style="margin:0">Weigh in at The Flex Facility, log in Flex Fuel for 90 days, and compete by percentage of body weight lost. There's a winner every month, grand prizes at day 90, a Most Consistent award, and finisher rewards for everyone who logs 70 or more of the 90 days.</p></div>
   </section>
 
   <section style="padding-top:0">
     <div class="card rules-sec">
-      <h2>1. Who can enter</h2>
+      <h2>1. When it starts</h2>
+      <ol class="rules">
+        <li><b>Kickoff weigh-in week: Sunday, December 27, 2026 to Sunday, January 3, 2027.</b> Come to The Flex Facility any day that week for your starting weigh-in.</li>
+      </ol>
+      <span class="todo">TODO (Kenny's pick, Option A or B): whether everyone's 90 days run together (Jan 4 to Apr 3, 2027, with weigh-in weeks Jan 30 to Feb 5, Mar 1 to 7 and Mar 31 to Apr 6) or each person's 90 days start at their own first weigh-in. Wording for both options is ready.</span>
+    </div>
+
+    <div class="card rules-sec">
+      <h2>2. Who can enter</h2>
       <ol class="rules">
         <li>You must be 18 or older.</li>
-        <li>You must have an active Flex Fuel plan (monthly, 3 months or yearly). Every plan includes the challenge.
-          <span class="todo">TODO (owner): what happens if a plan is cancelled or lapses mid-challenge. Whether staff, trainers or their households can enter or win.</span></li>
+        <li>You must have an active Flex Fuel plan (monthly, 3 months or yearly). Every plan includes the challenge.</li>
+        <li>Your plan must be active on a prize date to win that prize. If your plan ends, you can keep your history, but you aren't ranked until it's active again.</li>
+        <li>Flex Facility staff and trainers can take part, but can't win prizes or rewards.</li>
       </ol>
     </div>
 
     <div class="card rules-sec">
-      <h2>2. Weigh-ins</h2>
+      <h2>3. Weigh-ins</h2>
       <ol class="rules">
         <li>Weigh-ins are in person at The Flex Facility at the start and on days 30, 60 and 90.</li>
-        <li>Every weigh-in is verified by a Flex Facility trainer.
-          <span class="todo">TODO (owner): weigh-in hours and how to book, the grace window around day 30/60/90, what happens after a missed weigh-in, and weigh-in conditions (same scale, clothing, time of day).</span></li>
+        <li>For the day 30, 60 and 90 weigh-ins, you can come in up to 3 days before or after the day.</li>
+        <li>Every weigh-in is on the same Flex Facility scale, shoes off, and is verified by a Flex Facility trainer. Weighing in at home doesn't count for the challenge.</li>
+        <li>If you miss a weigh-in, you can't win the prize for that date, but you're still in the challenge, and your logging still counts toward the Most Consistent award and finisher rewards.</li>
       </ol>
     </div>
 
     <div class="card rules-sec">
-      <h2>3. How rankings work</h2>
+      <h2>4. How rankings work</h2>
       <ol class="rules">
         <li>Rankings are by percentage of body weight lost since your starting weigh-in.</li>
-        <li>Rankings only count up to about 1% of body weight lost per week. Losing faster than that doesn't move you up, so crash dieting doesn't pay.
-          <span class="todo">TODO (owner): the exact cap formula (for example, 1% per week from day one, compounded or not) and how it's applied at day 30, 60 and 90.</span></li>
-        <li>Men and women are ranked separately once there are 40 or more entrants.
-          <span class="todo">TODO (owner): when the 40-entrant count is taken, and tiebreakers.</span></li>
+        <li>Rankings only count up to 1% of body weight lost per week since your starting weigh-in. That's at most 4.3% at day 30, 8.6% at day 60 and 12.9% at day 90. If you lose more, you're ranked at the cap, so crash dieting doesn't pay.</li>
+        <li>Men and women are ranked separately once there are 40 or more entrants. The count is taken on each prize date.</li>
+        <li>Ties are broken by the most days logged, then by the earlier starting weigh-in.</li>
       </ol>
     </div>
 
     <div class="card rules-sec">
-      <h2>4. Prizes and rewards</h2>
+      <h2>5. Prizes and rewards</h2>
       <ol class="rules">
-        <li><b>Monthly winners:</b> a winner on day 30 and on day 60.</li>
+        <li><b>Monthly winners:</b> the top-ranked entrant at the day 30 weigh-in, and again at day 60. You can win one monthly prize, and monthly winners can still win a grand prize.</li>
         <li><b>Grand prizes at day 90:</b> the top 3 by percentage of body weight lost.</li>
-        <li><b>Most Consistent award:</b> for logging.
-          <span class="todo">TODO (owner): how "most consistent" is measured and what counts as a logged day.</span></li>
-        <li><b>Finisher rewards:</b> everyone who logs 70 or more of the 90 days earns Flex Dollars.</li>
+        <li><b>Most Consistent award:</b> the entrant with the most logged days in the 90. A day counts as logged when you log at least 2 meals in Flex Fuel that day. Ties go to the longest logging streak.</li>
+        <li><b>Finisher rewards:</b> everyone who logs 70 or more of the 90 days earns Flex Dollars, store credit at The Flex Facility.</li>
+        <li>Prizes and Flex Dollar amounts are announced in the Flex Fuel app before each prize date. Winners are announced in the app within 7 days of each prize date.</li>
       </ol>
-      <span class="todo">TODO (owner): prize values for each award, Flex Dollar amounts, what Flex Dollars can be spent on and when they expire, whether one person can win more than one prize, and how and when winners are announced and paid.</span>
     </div>
 
     <div class="card rules-sec">
-      <h2>5. Privacy and fair play</h2>
-      <span class="todo">TODO (owner): what is shown publicly (name format, % lost, never weight?), photo/testimonial consent for winners, disqualification rules, and who has the final say on disputes.</span>
+      <h2>6. Privacy and fair play</h2>
+      <ol class="rules">
+        <li>Rankings show your first name, last initial and percentage lost. Your weight is never shown.</li>
+        <li>Winner photos and stories are only shared with your permission.</li>
+        <li>Faked weigh-ins or logs, or unsafe weight-loss methods, mean disqualification.</li>
+        <li>The Flex Facility has the final say on every result and dispute.</li>
+      </ol>
     </div>
 
     <div class="card rules-sec">
-      <h2>6. Health</h2>
+      <h2>7. Health</h2>
       <p class="muted" style="margin:0">Flex Fuel and Coach Kenny are not licensed dietitians. This is general nutrition guidance, not medical advice. Talk to your doctor before changing your diet if you have a medical condition, are pregnant, or have a history of disordered eating.</p>
     </div>
 
