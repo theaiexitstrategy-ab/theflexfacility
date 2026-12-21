@@ -18,8 +18,7 @@
     { "source": "/fuel/agent/rules", "destination": "/fuel-agent-rules.html" },
     { "source": "/reviews", "destination": "/reviews.html" },
     { "source": "/about", "destination": "/about.html" },
-    { "source": "/manual", "destination": "/manual.html" },
-    { "source": "/abtest", "destination": "/abtest.html" }
+    { "source": "/manual", "destination": "/manual.html" }
   ],
   "functions": {
     "api/fuel-challenge.js": {
