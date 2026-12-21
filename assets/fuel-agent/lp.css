@@ -1,0 +1,74 @@
+/* © 2026 GoElev8.ai | Aaron Bryant. All rights reserved. Unauthorized use prohibited. */
+/* Flex Fuel landing page (/fuel/agent) and rules (/fuel/agent/rules).
+   Loads after agent.css and reuses its tokens, buttons, cards and FAQ styles.
+   Mobile-first; widens to a 3-column layout from 900px. */
+
+.lp-wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+.lp-narrow { max-width: 720px; }
+.lp-center { text-align: center; }
+.topbar.lp-wrap { max-width: 1080px; }
+.topbar .link { padding: 10px 4px; }
+
+.skip { position: absolute; left: 12px; top: -60px; z-index: 60; padding: 10px 14px; border-radius: 10px; background: var(--gold); color: #0d0d0d; font-weight: 700; text-decoration: none; }
+.skip:focus { top: 12px; }
+
+/* Hero */
+.lp-hero { display: grid; gap: 24px; padding-top: 18px; padding-bottom: 26px; text-align: center; }
+.lp-hero .emblem { margin: 0 auto 18px; }
+.lp-hero h1 span { color: var(--gold); }
+.lp-hero .lede { font-size: 18px; color: var(--muted); max-width: 480px; margin: 14px auto 22px; }
+.lp-hero-note { margin: 12px 0 0; }
+.lp-hero-photo { margin: 0 auto; max-width: 300px; border-radius: 20px; overflow: hidden; border: 1px solid var(--gold-line); background: var(--card); }
+.lp-hero-photo img { width: 100%; height: auto; }
+
+/* Grids */
+.lp-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.lp-grid .card + .card { margin-top: 0; }
+.lp-features .card h3 { margin: 10px 0 6px; }
+.lp-features .card p { margin: 0; color: var(--muted); font-size: 15px; }
+.lp-features .ico { font-size: 26px; line-height: 1; }
+
+/* Challenge */
+.lp-challenge h2 { margin-top: 6px; }
+.lp-challenge-lede { font-size: 17px; margin: 10px 0 16px; }
+.lp-points { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
+.lp-points li { position: relative; padding: 12px 14px 12px 40px; border-radius: 12px; background: var(--card-2); color: var(--muted); font-size: 15px; }
+.lp-points li::before { content: "✓"; position: absolute; left: 14px; top: 12px; color: var(--gold); font-weight: 800; }
+.lp-points b { color: var(--text); }
+.lp-rules-link { font-weight: 700; display: inline-block; padding: 6px 0; }
+
+/* Pricing */
+.section-head.lp-center p.muted { margin: 8px 0 0; }
+.plan { display: flex; flex-direction: column; text-align: center; padding: 22px 20px; }
+.plan-tag { min-height: 18px; margin: 0 0 6px; font: 700 12px/1.5 var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.plan h3 { font-size: 24px; text-transform: uppercase; }
+.price { margin: 10px 0 2px; font-family: var(--display); }
+.price b { font-size: 52px; font-weight: 800; line-height: 1; }
+.price span { font-size: 22px; font-weight: 700; color: var(--muted); }
+.plan-sub { margin: 0 0 18px; color: var(--muted); font-size: 15px; flex: 1; }
+.plan.featured { border: 2px solid var(--gold); background: linear-gradient(180deg, rgba(200,168,75,.12), rgba(200,168,75,0) 65%), var(--card); }
+.lp-renew { margin: 16px auto 0; max-width: 520px; }
+
+.lp-final { padding-top: 0; }
+
+/* Footer */
+.lp-fine { max-width: 640px; margin: 0 auto 16px; color: var(--dim); font-size: 13px; line-height: 1.5; }
+.lp-phone { margin: 0 0 8px; color: var(--muted); }
+.lp-phone a { font-weight: 700; }
+
+@media (min-width: 640px) {
+  .lp-features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  section { padding: 48px 0; }
+  .lp-hero { grid-template-columns: 1.2fr 1fr; align-items: center; gap: 48px; text-align: left; padding-top: 30px; }
+  .lp-hero .emblem { margin: 0 0 20px; }
+  .lp-hero h1 { font-size: 64px; }
+  .lp-hero .lede { margin-left: 0; }
+  .lp-hero .cta-stack { margin: 0; grid-template-columns: 1fr 1fr; max-width: 460px; }
+  .lp-hero-photo { max-width: 400px; margin-right: 0; }
+  .lp-features { grid-template-columns: repeat(3, 1fr); }
+  .lp-points { grid-template-columns: 1fr 1fr; }
+  .lp-challenge { padding: 32px; }
+  .lp-plans { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+}
